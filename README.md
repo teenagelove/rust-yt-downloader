@@ -29,25 +29,17 @@ A lightweight Rust-based Telegram bot that extracts and downloads audio from You
 - Rust 2024 edition
 - Telegram Bot Token from [@BotFather](https://t.me/BotFather)
 
-## Configuration
-
-Create a `.env` file in the project root:
-
-```
-TELEGRAM_BOT_TOKEN=your_token_here
-```
-
 ## Local Development
 
 1. Clone the repository:
 ```
-git clone https://github.com/your-username/rust-yt-downloader.git
+git clone https://github.com/teenagelove/rust-yt-downloader.git
 cd rust-yt-downloader
 ```
 
 2. Run the bot:
 ```
-cargo run
+TELOXIDE_TOKEN=your_token_here cargo run
 ```
 
 3. Send a YouTube link to your bot in Telegram and receive audio back.
@@ -75,7 +67,3 @@ cargo run
 ├── .gitignore         # Git ignore rules
 └── README.md          # This file
 ```
-
-## License
-
-MIT
