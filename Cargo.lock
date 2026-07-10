@@ -2304,11 +2304,13 @@ dependencies = [
 name = "rust-yt-downloader"
 version = "0.1.0"
 dependencies = [
+ "bytes",
  "log",
  "pretty_env_logger",
  "rusty_ytdl",
  "teloxide",
  "tokio",
+ "url",
 ]
 
 [[package]]
